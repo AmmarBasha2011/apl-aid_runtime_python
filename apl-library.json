@@ -1,20 +1,20 @@
 {
-  "name": "aid_runtime_python",
-  "package": "aid-runtime-python",
-  "version": "1.0.0",
-  "title": "مكتبة aid_runtime_python — مكتبة aid_runtime للغة APL للغة APL",
-  "description": "مكتبة aid_runtime للغة APL. كلمات عربية للغة APL تلف حزمة aid_runtime.",
-  "entry": "aid_runtime_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aid-runtime-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aid_runtime_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aid_runtime_python"
+ "name": "aid_runtime_python",
+ "package": "aid-runtime-python",
+ "version": "1.0.0",
+ "title": "مكتبة aid_runtime_python للغة APL",
+ "description": "مكتبة aid_runtime للغة APL. كلمات عربية للغة APL تلف حزمة aid_runtime.",
+ "entry": "aid_runtime_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aid-runtime-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aid_runtime_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aid_runtime_python"
 }
